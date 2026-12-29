@@ -1,0 +1,18 @@
+/* Northlight Curling Club page shell: the canvas carries the whole rink. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #07131f; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(900px 480px at 50% -10%, rgba(64, 224, 190, .22), transparent 60%),
+    radial-gradient(700px 420px at 88% 110%, rgba(126, 87, 255, .18), transparent 60%),
+    linear-gradient(180deg, #0a1d2e, #050e18 70%);
+}
+#rink-wrap { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+#rink {
+  display: block; width: 100%; height: auto; border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55), 0 0 0 1px rgba(190, 235, 255, .18);
+  cursor: crosshair; touch-action: none; user-select: none;
+}
+#fallback { display: none; color: #dff4ff; text-align: center; padding: 2rem; }
